@@ -36,36 +36,7 @@ export interface RecordingSession {
 	duration?: number;
 	events: any[];
 	title?: string;
-	steps?: ChromeDevToolsStep[]; // Chrome DevTools compatible format
-}
-
-// Chrome DevTools Recorder compatible step format
-export interface ChromeDevToolsStep {
-	type:
-		| "click"
-		| "change"
-		| "keyDown"
-		| "keyUp"
-		| "scroll"
-		| "navigate"
-		| "waitForElement"
-		| "assertElement";
-	target?: {
-		selectors: string[][];
-	};
-	offsetX?: number;
-	offsetY?: number;
-	button?: "primary" | "secondary" | "middle";
-	key?: string;
-	value?: string;
-	url?: string;
-	assertedEvents?: Array<{
-		type: string;
-		title?: string;
-		url?: string;
-	}>;
-	timeout?: number;
-	frame?: number[];
+	steps?: any[];
 }
 
 export interface RecordingData {
